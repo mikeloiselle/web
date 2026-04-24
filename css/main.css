@@ -1,0 +1,170 @@
+li {
+  float: left;
+  list-style-type: none;
+  width: 33.33%;
+}
+
+body {
+  background-color: #3c6e71;
+}
+
+a {
+  text-decoration: none;
+}
+a:hover {
+  background-color: #ffffff;
+  color: black;
+}
+
+h1 {
+  color: ghostwhite;
+  font-size: 50px;
+  text-align: center;
+  margin-top: 100px;
+  //font-family: fantasy;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+/*
+p{
+font-weight:bold;
+ font-size: medium;
+//width: 85%; 
+background-color: beige;
+//padding-left: 60px;
+margin-left: 5%;    
+margin-right: 5%;
+font-family: sans-serif;
+border-radius: 15px;
+
+}
+*/
+#topnav {
+  //  padding-bottom: 5px;
+  padding-left: 0px;
+}
+
+.navBar {
+  display: block;
+  padding: 8px;
+  background-color: #353535;
+  text-decoration: none;
+  color: ghostwhite;
+  text-align: center;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  //width: 33.33%;
+  x//float: left;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+footer {
+  color: white;
+  text-align: center;
+  font-size: small;
+}
+
+#main {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-weight: bold;
+  font-size: medium;
+  background-color: beige;
+  margin-left: 5%;
+  margin-right: 5%;
+  font-family: sans-serif;
+  border-radius: 15px;
+}
+
+#rex {
+  position: relative;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-weight: bold;
+  font-size: medium;
+  background-color: black;
+  margin-left: 5%;
+  margin-right: 5%;
+  font-family: sans-serif;
+  border-radius: 15px;
+  height: 600px;
+}
+
+#box0,
+#box1,
+#box2 {
+  width: 25%;
+  height: 250px;
+  padding-left: 6.25%;
+  padding-top: 10%;
+}
+#mainContact {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-weight: bold;
+  font-size: 40px;
+  background-color: beige;
+  margin-left: 5%;
+  margin-right: 5%;
+  font-family: sans-serif;
+  border-radius: 15px;
+  height: 550px;
+}
+
+#contact {
+  border: 0px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+  width: 400px;
+  border-radius: 25px;
+  float: right;
+}
+
+.project {
+  float: none;
+  font-size: 24px;
+  padding: 10px;
+  width: auto;
+}
+
+#h2title {
+  color: red;
+}
+
+a {
+  color: black;
+}
+
+#h3ex {
+  color: #663d61;
+}
+
+#better {
+  background-color: royalblue;
+  //color: crimson;
+}
+
+#resume {
+  font-size: 40px;
+}
+
+#spin {
+  position: absolute;
+  width: 50%;
+  bottom: 0;
+  margin-left: 25%;
+  margin-right: 25%;
+  border-radius: 5px;
+  background-color: green;
+  height: 45px;
+  color: white;
+  margin-bottom: 5%;
+}
